@@ -1,74 +1,96 @@
-# OpenGuard
+# AIMod - AI-Powered Discord Moderation Bot
 
-OpenGuard is a modular and extensible Discord moderation bot, designed to automate server management, enforce community rules, and protect members from abuse and spam. Written in Python and licensed under GPL-3.0, OpenGuard integrates seamlessly into Discord servers and provides customizable features for a wide range of moderation needs.
+Welcome to the comprehensive documentation for **AIMod**, an advanced AI-powered Discord moderation bot that provides intelligent, automated moderation capabilities for Discord servers.
 
-## Features
+## 🚀 Quick Navigation
 
-- **Automated Moderation:** Detects spam, abusive language, and unwanted behaviors with configurable triggers.
-- **Customizable Rules:** Define server-specific moderation policies using YAML or JSON configuration.
-- **Logging & Auditing:** Tracks moderation actions and provides audit logs for server administrators.
-- **Role Management:** Manages user roles and permissions in response to infractions or server events.
-- **Extensible Plugins:** Add or remove features via a clean plugin architecture for future-proof customization.
-- **Notifications:** Sends alerts to moderators and users for rule violations, warnings, and bans.
-- **Multi-language Support:** Adapt moderation messages for international communities.
+### Core Documentation
+- **[[Architecture Overview]]** - System architecture and component relationships
+- **[[AI Moderation System]]** - Core AI moderation capabilities and processing flow
+- **[[Database System]]** - PostgreSQL database structure and operations
+- **[[Dashboard System]]** - Web dashboard for bot management
 
-## Setup
+### Features & Components
+- **[[Cogs and Commands]]** - Complete command reference and cog documentation
+- **[[Configuration System]]** - Guild settings and channel-specific configuration
+- **[[Security Features]]** - Bot detection, raid defense, and global ban system
+- **[[Logging and Analytics]]** - Comprehensive logging and statistics system
 
-### Prerequisites
+### Setup & Deployment
+- **[[Installation Guide]]** - Complete setup instructions
+- **[[Production Deployment]]** - Production environment setup
+- **[[Database Migration]]** - PostgreSQL migration from JSON
+- **[[Developer Guide]]** - Development setup and contribution guidelines
 
-- Python 3.8 or newer
-- Discord bot token ([Create a bot](https://discord.com/developers/applications))
+## 📋 Project Overview
 
-### Installation
+AIMod is a sophisticated Discord moderation bot that leverages artificial intelligence to automatically moderate Discord servers. Built with Python and Discord.py, it provides:
 
-Clone the repository:
-```sh
-git clone https://github.com/discordOpenGuard/OpenGuard.git
-cd OpenGuard
-```
+### Key Features
+- **🤖 AI-Powered Moderation**: Uses LiteLLM with multiple AI providers for intelligent content analysis
+- **🛡️ Advanced Security**: Bot detection, raid defense, and global ban management
+- **📊 Web Dashboard**: React-based dashboard for configuration and analytics
+- **🗄️ PostgreSQL Backend**: Robust database system with Redis caching
+- **⚙️ Flexible Configuration**: Per-guild and per-channel customization
+- **📈 Analytics & Logging**: Comprehensive moderation statistics and logging
 
-Install dependencies:
-```sh
-pip install -r requirements.txt
-```
+### Architecture Highlights
+- **Modular Cog System**: Organized functionality into discrete cogs
+- **Async/Await**: Full asynchronous operation for optimal performance
+- **RESTful API**: FastAPI backend for dashboard integration
+- **Scalable Design**: Auto-sharded bot supporting multiple servers
+- **Production Ready**: Systemd services, Nginx configuration, and monitoring
 
-### Configuration
+### Technology Stack
+- **Backend**: Python 3.11+, Discord.py, FastAPI, PostgreSQL, Redis
+- **Frontend**: React, TypeScript, Tailwind CSS
+- **AI Integration**: LiteLLM (OpenRouter, GitHub Copilot, multiple providers)
+- **Infrastructure**: Nginx, Cloudflared, Systemd
+- **Development**: Pytest, Black, Pre-commit hooks
 
-1. Copy the sample configuration:
-    ```sh
-    cp config.example.yaml config.yaml
-    ```
-2. Edit `config.yaml` to add your Discord bot token and server-specific settings.
+## 🎯 Core Capabilities
 
-### Running the Bot
+### AI Moderation
+- Intelligent message analysis using state-of-the-art language models
+- Context-aware decision making with server rules integration
+- Support for text, images, and media content analysis
+- Customizable moderation actions (warn, timeout, ban)
+- Appeal system for moderation decisions
 
-```sh
-python main.py
-```
+### Security & Protection
+- Real-time bot detection and automated responses
+- Raid defense with configurable thresholds and actions
+- Global ban system for severe violations across servers
+- Rate limiting and spam protection
+- Whitelist management for trusted users and roles
 
-## Usage
+### Management & Analytics
+- Comprehensive web dashboard for server administrators
+- Real-time moderation statistics and analytics
+- User infraction tracking and history
+- Command usage analytics and performance metrics
+- Advanced logging with webhook integration
 
-Once started, OpenGuard will join your Discord server and begin monitoring activity according to your configuration.
+## 📚 Documentation Structure
 
-- Use `!help` in Discord to view available commands.
-- Moderators can adjust rules and actions via the configuration file or bot commands (if enabled).
-- Audit logs are stored in the `logs/` directory.
+This wiki is organized into several main sections:
 
-## Contributing
+1. **Core Systems**: Architecture, AI moderation, database, and dashboard
+2. **Feature Documentation**: Detailed coverage of all bot features and commands
+3. **Configuration**: Setup and customization guides
+4. **Deployment**: Production setup and maintenance
+5. **Development**: Contributing and extending the bot
 
-Contributions are welcome! Please fork the repo, create a feature branch, and submit a pull request.
+Each section provides both high-level overviews and detailed technical documentation suitable for administrators, developers, and contributors.
 
-- Follow PEP8 style guidelines.
-- Add tests for any new features.
-- Ensure that no sensitive information (e.g., bot tokens) is committed.
+## 🔗 Quick Links
 
-## License
+- **[GitHub Repository](https://github.com/discordaimod/openguard.wiki)** - Source code and issues
+- **[Discord Server](https://discord.gg/SBCzKepBWF)** - Community support
+- **[OpenGuard Site](https://openguard.lol)** - Official website
+- **[API Documentation](./api-docs)** - REST API reference
 
-This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
+---
 
-## Links
-
-- [GitHub Repo](https://github.com/discordaimod/openguard)
-- [Discord Support Server](https://discord.gg/SBCzKepBWF)
-- [OpenGuard site](https://openguard.lol)
-- [Discord Developer Portal](https://discord.com/developers/applications)
+*Last updated: 2025-01-13*
+*Documentation for AIMod v2.0.0*
